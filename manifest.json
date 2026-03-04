@@ -1,0 +1,21 @@
+{
+  "name": "競輪AI KAI-X (Ultimate Hybrid)",
+  "short_name": "KAI-X UH",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#f1f5f9",
+  "description": "競輪予想AI KAI-X Ultimate Hybrid (Ver.10.5 UH-EX)",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
